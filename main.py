@@ -19,3 +19,5 @@ if __name__ == "__main__":
     success, message = user_login(input_username, input_password)
     print(message)
 #这是一行注释
+#又一行注释
+# C4分支R4要求：添加专属功能标记  # C4专属注释
